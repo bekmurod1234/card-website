@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.card{
+    display: flex;
+    background: #F3F3F3;
+    width: 600px;
+height: 310px;
+justify-content: space-between;
+opacity: 1;
+border-radius: 45px;
+border-width: 1px;
+box-shadow: 0px 5px 0px 0px #191A23;
+border: 1px solid #191A23;
+margin-top: 100px;
+margin-left: 200px;
+align-items: center;
+}
+.card:hover{
+    background-color: blue;
+}
+
+.card2{
+    width: 600px;
+height: 310px;
+justify-content: space-between;
+opacity: 1;
+border-radius: 45px;
+border-width: 1px;
+padding: 50px;
+margin-top: 70px;
+}
+.h1{
+    background-color:greenyellow;
+    width: 90px;
+height: 38px;
+opacity: 1;
+gap: 10px;
+padding-right: 7px;
+padding-left: 7px;
+border-radius: 7px;
+margin-left: -1px;
+text-align: center;
+}
+.h2{
+    background-color: greenyellow;
+    width: 161px;
+height: 38px;
+opacity: 1;
+gap: 10px;
+padding-right: 7px;
+padding-left: 7px;
+border-radius: 7px;
+text-align: center;
+}
+.card3{
+    width: 210px;
+height: 192px;
+opacity: 1;
+margin-top: -90px;
+}
+.cardd{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 79px;
+    margin-left: -10px;
+}
+p{
+    width: 108px;
+height: 28px;
+opacity: 1;
+font-family: Space Grotesk;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+.card4{
+    margin-top: 20px;
+    margin-left: -130px;
+    width: 210px;
+height: 192px;
+opacity: 1;
+
+}
